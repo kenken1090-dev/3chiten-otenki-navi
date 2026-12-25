@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:22:08+09:00",
+ "updated": "2026-12-25T19:10:58+09:00",
  "source": "日本気象協会 tenki.jp",
  "sourceUrl": "https://tenki.jp/",
  "places": [
@@ -16,9 +16,9 @@
     "min": 6,
     "precipSlots": [
      null,
-     70,
-     90,
-     30
+     null,
+     null,
+     40
     ],
     "wind": "北北西 3m/s"
    },
@@ -26,7 +26,7 @@
     "date": "2026-12-26",
     "label": "明日 12月26日",
     "weekday": "土",
-    "telop": "曇時々雪",
+    "telop": "晴のち雪",
     "max": 8,
     "min": 5,
     "precipSlots": [
@@ -35,13 +35,13 @@
      60,
      30
     ],
-    "wind": "北北西 3m/s"
+    "wind": "北西 3m/s"
    },
    "hourly": [
     {
      "hour": 1,
      "weather": "晴れ",
-     "temp": 5.6,
+     "temp": 6.0,
      "prob": null,
      "precip": 0.0,
      "humidity": 85,
@@ -51,7 +51,7 @@
     {
      "hour": 2,
      "weather": "曇り",
-     "temp": 5.7,
+     "temp": 6.0,
      "prob": null,
      "precip": 0.0,
      "humidity": 86,
@@ -131,7 +131,7 @@
     {
      "hour": 10,
      "weather": "弱雨",
-     "temp": 6.7,
+     "temp": 6.5,
      "prob": null,
      "precip": 1.0,
      "humidity": 96,
@@ -141,140 +141,140 @@
     {
      "hour": 11,
      "weather": "弱雨",
-     "temp": 7.2,
+     "temp": 7.4,
      "prob": null,
      "precip": 1.0,
-     "humidity": 95,
-     "windDir": "北",
-     "windSpeed": 2.0
+     "humidity": 97,
+     "windDir": "西",
+     "windSpeed": 1.0
     },
     {
      "hour": 12,
      "weather": "小雨",
-     "temp": 7.2,
-     "prob": 70,
-     "precip": 0.8,
-     "humidity": 95,
-     "windDir": "北北西",
-     "windSpeed": 2.0
+     "temp": 8.0,
+     "prob": null,
+     "precip": 0.4,
+     "humidity": 97,
+     "windDir": "北北東",
+     "windSpeed": 1.0
     },
     {
      "hour": 13,
-     "weather": "小雨",
-     "temp": 6.8,
-     "prob": 70,
-     "precip": 0.6,
-     "humidity": 96,
-     "windDir": "北北西",
+     "weather": "弱雨",
+     "temp": 7.9,
+     "prob": null,
+     "precip": 1.0,
+     "humidity": 98,
+     "windDir": "西北西",
      "windSpeed": 2.0
     },
     {
      "hour": 14,
-     "weather": "弱雨",
-     "temp": 6.5,
-     "prob": 80,
-     "precip": 1.0,
-     "humidity": 96,
-     "windDir": "北北西",
-     "windSpeed": 3.0
+     "weather": "雨",
+     "temp": 7.0,
+     "prob": null,
+     "precip": 3.0,
+     "humidity": 97,
+     "windDir": "北西",
+     "windSpeed": 1.0
     },
     {
      "hour": 15,
      "weather": "弱雨",
-     "temp": 6.1,
-     "prob": 80,
+     "temp": 7.0,
+     "prob": null,
      "precip": 1.0,
-     "humidity": 96,
+     "humidity": 98,
      "windDir": "北北西",
-     "windSpeed": 3.0
+     "windSpeed": 2.0
     },
     {
      "hour": 16,
-     "weather": "雨",
-     "temp": 5.5,
-     "prob": 90,
-     "precip": 3.0,
+     "weather": "弱雨",
+     "temp": 6.0,
+     "prob": null,
+     "precip": 1.0,
      "humidity": 96,
      "windDir": "北北西",
      "windSpeed": 3.0
     },
     {
      "hour": 17,
-     "weather": "弱雨",
-     "temp": 5.7,
-     "prob": 60,
-     "precip": 1.0,
-     "humidity": 95,
-     "windDir": "北",
+     "weather": "雨",
+     "temp": 5.5,
+     "prob": null,
+     "precip": 3.0,
+     "humidity": 96,
+     "windDir": "北北西",
      "windSpeed": 2.0
     },
     {
      "hour": 18,
-     "weather": "曇り",
-     "temp": 6.0,
-     "prob": 30,
-     "precip": 0.0,
-     "humidity": 96,
+     "weather": "小雨",
+     "temp": 6.3,
+     "prob": null,
+     "precip": 0.1,
+     "humidity": 95,
      "windDir": "北北西",
      "windSpeed": 1.0
     },
     {
      "hour": 19,
      "weather": "曇り",
-     "temp": 6.0,
+     "temp": 6.3,
      "prob": 30,
      "precip": 0.0,
-     "humidity": 96,
+     "humidity": 95,
      "windDir": "北西",
      "windSpeed": 1.0
     },
     {
      "hour": 20,
      "weather": "曇り",
-     "temp": 5.8,
-     "prob": 30,
+     "temp": 6.1,
+     "prob": 40,
      "precip": 0.0,
-     "humidity": 96,
+     "humidity": 95,
      "windDir": "北西",
      "windSpeed": 1.0
     },
     {
      "hour": 21,
-     "weather": "晴れ",
-     "temp": 5.7,
+     "weather": "曇り",
+     "temp": 5.8,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 96,
+     "humidity": 95,
      "windDir": "西北西",
      "windSpeed": 1.0
     },
     {
      "hour": 22,
      "weather": "曇り",
-     "temp": 5.2,
+     "temp": 5.4,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 97,
+     "humidity": 96,
      "windDir": "北西",
      "windSpeed": 1.0
     },
     {
      "hour": 23,
      "weather": "曇り",
-     "temp": 5.0,
+     "temp": 5.3,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 98,
-     "windDir": "北北西",
+     "humidity": 96,
+     "windDir": "北北東",
      "windSpeed": 1.0
     },
     {
      "hour": 24,
      "weather": "曇り",
-     "temp": 4.9,
+     "temp": 5.0,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 97,
+     "humidity": 96,
      "windDir": "西",
      "windSpeed": 1.0
     }
@@ -283,14 +283,14 @@
     {
      "dateLabel": "12月27日(日)",
      "telop": "晴",
-     "max": 6,
+     "max": 7,
      "min": -2,
      "prob": 10
     },
     {
      "dateLabel": "12月28日(月)",
      "telop": "晴",
-     "max": 9,
+     "max": 10,
      "min": -2,
      "prob": 10
     },
@@ -304,7 +304,7 @@
     {
      "dateLabel": "12月30日(水)",
      "telop": "晴時々曇",
-     "max": 9,
+     "max": 10,
      "min": 0,
      "prob": 30
     },
@@ -312,8 +312,8 @@
      "dateLabel": "12月31日(木)",
      "telop": "曇のち雨",
      "max": 7,
-     "min": 1,
-     "prob": 70
+     "min": 2,
+     "prob": 80
     },
     {
      "dateLabel": "01月01日(金)",
@@ -326,21 +326,21 @@
      "dateLabel": "01月02日(土)",
      "telop": "晴時々曇",
      "max": 9,
-     "min": 1,
+     "min": 2,
      "prob": 40
     },
     {
      "dateLabel": "01月03日(日)",
      "telop": "晴",
-     "max": 10,
+     "max": 9,
      "min": 0,
      "prob": 10
     },
     {
      "dateLabel": "01月04日(月)",
      "telop": "晴",
-     "max": 11,
-     "min": 1,
+     "max": 10,
+     "min": 0,
      "prob": 20
     }
    ]
@@ -353,31 +353,31 @@
     "date": "2026-12-25",
     "label": "今日 12月25日",
     "weekday": "金",
-    "telop": "雨のち曇",
-    "max": 6,
+    "telop": "晴のち曇",
+    "max": 7,
     "min": 5,
     "precipSlots": [
      null,
-     70,
-     90,
-     30
+     null,
+     null,
+     20
     ],
-    "wind": "北北西 3m/s"
+    "wind": "北北西 2m/s"
    },
    "tomorrow": {
     "date": "2026-12-26",
     "label": "明日 12月26日",
     "weekday": "土",
-    "telop": "曇のち雪",
+    "telop": "曇時々雪",
     "max": 7,
-    "min": 4,
+    "min": 5,
     "precipSlots": [
      30,
-     40,
+     30,
      60,
-     60
+     40
     ],
-    "wind": "北北西 5m/s"
+    "wind": "北北西 6m/s"
    },
    "hourly": [
     {
@@ -483,141 +483,141 @@
     {
      "hour": 11,
      "weather": "弱雨",
-     "temp": 5.8,
+     "temp": 5.9,
      "prob": null,
      "precip": 1.0,
-     "humidity": 92,
-     "windDir": "北北西",
-     "windSpeed": 2.0
+     "humidity": 96,
+     "windDir": "北西",
+     "windSpeed": 1.0
     },
     {
      "hour": 12,
      "weather": "小雨",
-     "temp": 6.1,
-     "prob": 70,
-     "precip": 0.9,
-     "humidity": 92,
-     "windDir": "北",
-     "windSpeed": 2.0
+     "temp": 7.0,
+     "prob": null,
+     "precip": 0.0,
+     "humidity": 97,
+     "windDir": "北北西",
+     "windSpeed": 1.0
     },
     {
      "hour": 13,
-     "weather": "小雨",
-     "temp": 6.3,
-     "prob": 70,
-     "precip": 0.5,
-     "humidity": 93,
+     "weather": "弱雨",
+     "temp": 6.4,
+     "prob": null,
+     "precip": 1.0,
+     "humidity": 96,
      "windDir": "北北西",
-     "windSpeed": 2.0
+     "windSpeed": 1.0
     },
     {
      "hour": 14,
      "weather": "弱雨",
      "temp": 6.0,
-     "prob": 80,
+     "prob": null,
      "precip": 1.0,
-     "humidity": 94,
+     "humidity": 95,
      "windDir": "北北西",
-     "windSpeed": 2.0
+     "windSpeed": 1.0
     },
     {
      "hour": 15,
-     "weather": "弱雨",
+     "weather": "小雨",
      "temp": 5.5,
-     "prob": 90,
-     "precip": 2.0,
-     "humidity": 94,
+     "prob": null,
+     "precip": 0.2,
+     "humidity": 96,
      "windDir": "北北西",
-     "windSpeed": 3.0
+     "windSpeed": 2.0
     },
     {
      "hour": 16,
      "weather": "弱雨",
-     "temp": 5.3,
-     "prob": 90,
+     "temp": 5.5,
+     "prob": null,
      "precip": 2.0,
+     "humidity": 95,
+     "windDir": "北",
+     "windSpeed": 2.0
+    },
+    {
+     "hour": 17,
+     "weather": "弱雨",
+     "temp": 5.5,
+     "prob": null,
+     "precip": 2.0,
+     "humidity": 96,
+     "windDir": "北北西",
+     "windSpeed": 1.0
+    },
+    {
+     "hour": 18,
+     "weather": "曇り",
+     "temp": 6.1,
+     "prob": null,
+     "precip": 0.0,
      "humidity": 94,
      "windDir": "北北西",
      "windSpeed": 2.0
     },
     {
-     "hour": 17,
-     "weather": "小雨",
-     "temp": 5.5,
-     "prob": 60,
-     "precip": 0.4,
-     "humidity": 95,
-     "windDir": "北北西",
-     "windSpeed": 2.0
-    },
-    {
-     "hour": 18,
-     "weather": "曇り",
-     "temp": 5.7,
-     "prob": 20,
-     "precip": 0.0,
-     "humidity": 95,
-     "windDir": "北北西",
-     "windSpeed": 1.0
-    },
-    {
      "hour": 19,
-     "weather": "曇り",
-     "temp": 5.7,
+     "weather": "晴れ",
+     "temp": 6.0,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 95,
-     "windDir": "北北西",
+     "humidity": 93,
+     "windDir": "北西",
      "windSpeed": 1.0
     },
     {
      "hour": 20,
-     "weather": "曇り",
-     "temp": 5.6,
-     "prob": 20,
+     "weather": "晴れ",
+     "temp": 5.8,
+     "prob": 10,
      "precip": 0.0,
-     "humidity": 95,
-     "windDir": "西北西",
+     "humidity": 94,
+     "windDir": "北西",
      "windSpeed": 1.0
     },
     {
      "hour": 21,
-     "weather": "曇り",
-     "temp": 5.4,
-     "prob": 20,
+     "weather": "晴れ",
+     "temp": 5.5,
+     "prob": 10,
      "precip": 0.0,
-     "humidity": 95,
-     "windDir": "西南西",
+     "humidity": 93,
+     "windDir": "南南西",
      "windSpeed": 1.0
     },
     {
      "hour": 22,
      "weather": "曇り",
-     "temp": 5.2,
+     "temp": 5.3,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 96,
-     "windDir": "西北西",
+     "humidity": 93,
+     "windDir": "南西",
      "windSpeed": 1.0
     },
     {
      "hour": 23,
      "weather": "曇り",
-     "temp": 4.7,
-     "prob": 30,
+     "temp": 4.9,
+     "prob": 20,
      "precip": 0.0,
-     "humidity": 97,
-     "windDir": "西",
+     "humidity": 95,
+     "windDir": "西北西",
      "windSpeed": 1.0
     },
     {
      "hour": 24,
      "weather": "曇り",
-     "temp": 4.5,
-     "prob": 30,
+     "temp": 4.9,
+     "prob": 20,
      "precip": 0.0,
-     "humidity": 97,
-     "windDir": "西",
+     "humidity": 94,
+     "windDir": "西南西",
      "windSpeed": 1.0
     }
    ],
@@ -626,15 +626,15 @@
      "dateLabel": "12月27日(日)",
      "telop": "晴時々曇",
      "max": 7,
-     "min": 0,
+     "min": -1,
      "prob": 30
     },
     {
      "dateLabel": "12月28日(月)",
      "telop": "晴",
-     "max": 9,
-     "min": -2,
-     "prob": 10
+     "max": 10,
+     "min": -1,
+     "prob": 0
     },
     {
      "dateLabel": "12月29日(火)",
@@ -654,34 +654,34 @@
      "dateLabel": "12月31日(木)",
      "telop": "曇のち雨",
      "max": 7,
-     "min": 1,
-     "prob": 70
+     "min": 2,
+     "prob": 80
     },
     {
      "dateLabel": "01月01日(金)",
      "telop": "雨のち曇",
-     "max": 11,
+     "max": 10,
      "min": 4,
      "prob": 80
     },
     {
      "dateLabel": "01月02日(土)",
      "telop": "晴時々曇",
-     "max": 9,
-     "min": 0,
+     "max": 10,
+     "min": 1,
      "prob": 40
     },
     {
      "dateLabel": "01月03日(日)",
      "telop": "晴",
-     "max": 11,
-     "min": 0,
+     "max": 9,
+     "min": -1,
      "prob": 10
     },
     {
      "dateLabel": "01月04日(月)",
      "telop": "晴",
-     "max": 11,
+     "max": 10,
      "min": 1,
      "prob": 20
     }
@@ -695,14 +695,14 @@
     "date": "2026-12-25",
     "label": "今日 12月25日",
     "weekday": "金",
-    "telop": "雨のち曇",
+    "telop": "晴時々曇",
     "max": 7,
     "min": 5,
     "precipSlots": [
      null,
-     70,
-     90,
-     30
+     null,
+     null,
+     40
     ],
     "wind": "北北西 4m/s"
    },
@@ -714,7 +714,7 @@
     "max": 8,
     "min": 6,
     "precipSlots": [
-     30,
+     20,
      30,
      60,
      40
@@ -825,141 +825,141 @@
     {
      "hour": 11,
      "weather": "弱雨",
-     "temp": 6.4,
+     "temp": 6.3,
      "prob": null,
      "precip": 1.0,
-     "humidity": 90,
+     "humidity": 95,
      "windDir": "北北西",
      "windSpeed": 2.0
     },
     {
      "hour": 12,
      "weather": "小雨",
-     "temp": 6.5,
-     "prob": 70,
-     "precip": 0.9,
-     "humidity": 91,
-     "windDir": "北",
-     "windSpeed": 2.0
+     "temp": 7.4,
+     "prob": null,
+     "precip": 0.0,
+     "humidity": 96,
+     "windDir": "北北西",
+     "windSpeed": 1.0
     },
     {
      "hour": 13,
-     "weather": "小雨",
-     "temp": 6.5,
-     "prob": 60,
-     "precip": 0.4,
-     "humidity": 92,
+     "weather": "弱雨",
+     "temp": 6.8,
+     "prob": null,
+     "precip": 1.0,
+     "humidity": 95,
      "windDir": "北北西",
-     "windSpeed": 3.0
+     "windSpeed": 2.0
     },
     {
      "hour": 14,
-     "weather": "弱雨",
-     "temp": 6.0,
-     "prob": 80,
-     "precip": 1.0,
-     "humidity": 94,
+     "weather": "雨",
+     "temp": 6.5,
+     "prob": null,
+     "precip": 3.0,
+     "humidity": 95,
+     "windDir": "北北西",
+     "windSpeed": 2.0
+    },
+    {
+     "hour": 15,
+     "weather": "小雨",
+     "temp": 6.5,
+     "prob": null,
+     "precip": 0.8,
+     "humidity": 96,
      "windDir": "北北西",
      "windSpeed": 3.0
     },
     {
-     "hour": 15,
+     "hour": 16,
      "weather": "弱雨",
-     "temp": 5.7,
-     "prob": 90,
-     "precip": 2.0,
-     "humidity": 94,
+     "temp": 6.0,
+     "prob": null,
+     "precip": 1.0,
+     "humidity": 95,
      "windDir": "北北西",
      "windSpeed": 4.0
     },
     {
-     "hour": 16,
-     "weather": "雨",
-     "temp": 5.6,
-     "prob": 90,
-     "precip": 4.0,
-     "humidity": 93,
+     "hour": 17,
+     "weather": "弱雨",
+     "temp": 5.5,
+     "prob": null,
+     "precip": 2.0,
+     "humidity": 94,
      "windDir": "北北西",
      "windSpeed": 3.0
     },
     {
-     "hour": 17,
-     "weather": "小雨",
-     "temp": 5.9,
-     "prob": 70,
-     "precip": 0.6,
-     "humidity": 93,
-     "windDir": "北北西",
-     "windSpeed": 2.0
-    },
-    {
      "hour": 18,
      "weather": "曇り",
-     "temp": 6.1,
-     "prob": 30,
+     "temp": 6.7,
+     "prob": null,
      "precip": 0.0,
-     "humidity": 94,
+     "humidity": 92,
      "windDir": "北北西",
      "windSpeed": 2.0
     },
     {
      "hour": 19,
      "weather": "曇り",
-     "temp": 6.4,
-     "prob": 30,
+     "temp": 6.7,
+     "prob": 40,
      "precip": 0.0,
-     "humidity": 93,
+     "humidity": 91,
      "windDir": "北北西",
      "windSpeed": 2.0
     },
     {
      "hour": 20,
-     "weather": "曇り",
-     "temp": 6.3,
+     "weather": "晴れ",
+     "temp": 6.5,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 93,
+     "humidity": 91,
      "windDir": "北北西",
      "windSpeed": 1.0
     },
     {
      "hour": 21,
-     "weather": "曇り",
-     "temp": 6.3,
+     "weather": "晴れ",
+     "temp": 6.5,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 93,
-     "windDir": "北北西",
+     "humidity": 91,
+     "windDir": "北",
      "windSpeed": 1.0
     },
     {
      "hour": 22,
-     "weather": "曇り",
+     "weather": "晴れ",
      "temp": 6.3,
-     "prob": 20,
+     "prob": 10,
      "precip": 0.0,
-     "humidity": 93,
+     "humidity": 91,
      "windDir": "北北西",
      "windSpeed": 1.0
     },
     {
      "hour": 23,
      "weather": "曇り",
-     "temp": 6.1,
+     "temp": 6.3,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 94,
-     "windDir": "北西",
+     "humidity": 91,
+     "windDir": "北北西",
      "windSpeed": 1.0
     },
     {
      "hour": 24,
      "weather": "曇り",
-     "temp": 5.7,
+     "temp": 5.8,
      "prob": 20,
      "precip": 0.0,
-     "humidity": 94,
-     "windDir": "北西",
+     "humidity": 91,
+     "windDir": "西北西",
      "windSpeed": 1.0
     }
    ],
@@ -974,9 +974,9 @@
     {
      "dateLabel": "12月28日(月)",
      "telop": "晴",
-     "max": 9,
+     "max": 10,
      "min": 0,
-     "prob": 10
+     "prob": 0
     },
     {
      "dateLabel": "12月29日(火)",
@@ -996,13 +996,13 @@
      "dateLabel": "12月31日(木)",
      "telop": "曇のち雨",
      "max": 8,
-     "min": 2,
-     "prob": 70
+     "min": 3,
+     "prob": 80
     },
     {
      "dateLabel": "01月01日(金)",
      "telop": "雨のち曇",
-     "max": 10,
+     "max": 11,
      "min": 6,
      "prob": 90
     },
@@ -1010,20 +1010,20 @@
      "dateLabel": "01月02日(土)",
      "telop": "晴",
      "max": 9,
-     "min": 2,
+     "min": 3,
      "prob": 40
     },
     {
      "dateLabel": "01月03日(日)",
      "telop": "晴",
-     "max": 11,
-     "min": 2,
+     "max": 9,
+     "min": 1,
      "prob": 10
     },
     {
      "dateLabel": "01月04日(月)",
      "telop": "晴",
-     "max": 11,
+     "max": 10,
      "min": 2,
      "prob": 20
     }
